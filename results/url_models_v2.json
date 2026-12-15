@@ -1,0 +1,52 @@
+{
+  "A_phiusiil_test": {
+    "pr_auc": 0.9943
+  },
+  "B_heldout_tranco_flagged_as_phishing": 0.1123,
+  "C_phish_vs_heldout_tranco": {
+    "pr_auc": 0.9419,
+    "fpr_at_95_recall": 0.3878
+  },
+  "hand_made": [
+    {
+      "type": "scam",
+      "p_phish": 1.0,
+      "url": "https://sbi-kyc-update.example-secure.com/login"
+    },
+    {
+      "type": "scam",
+      "p_phish": 1.0,
+      "url": "http://192.168.10.5/hdfc/verify-account"
+    },
+    {
+      "type": "scam",
+      "p_phish": 1.0,
+      "url": "https://paytm-refund-claim.in/offer?id=88231&ref=sms"
+    },
+    {
+      "type": "scam",
+      "p_phish": 1.0,
+      "url": "http://xn--pytm-5na.com/kyc"
+    },
+    {
+      "type": "legit",
+      "p_phish": 1.0,
+      "url": "https://www.amazon.in/gp/help/customer/display.html?nodeId=201"
+    },
+    {
+      "type": "legit",
+      "p_phish": 1.0,
+      "url": "https://accounts.google.com/signin/v2/identifier?service=mail"
+    },
+    {
+      "type": "legit",
+      "p_phish": 1.0,
+      "url": "https://www.irctc.co.in/nget/train-search"
+    },
+    {
+      "type": "legit",
+      "p_phish": 1.0,
+      "url": "https://www.sbi.co.in/web/personal-banking"
+    }
+  ]
+}

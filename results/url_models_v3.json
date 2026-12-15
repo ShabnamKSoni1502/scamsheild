@@ -1,0 +1,40 @@
+{
+  "host_only": {
+    "A_phiusiil_test_pr_auc": 0.7273,
+    "B1_heldout_tranco_bare_flagged": 0.0794,
+    "B2_heldout_tranco_with_paths_flagged": 0.0134,
+    "C_phish_vs_tranco_with_paths": {
+      "pr_auc": 0.9132,
+      "fpr_at_95_recall": 0.7554
+    },
+    "hand_made": [
+      "scam: 1.00  https://sbi-kyc-update.example-secure.com/login",
+      "scam: 1.00  http://192.168.10.5/hdfc/verify-account",
+      "scam: 0.93  https://paytm-refund-claim.in/offer?id=88231&ref=sms",
+      "scam: 0.46  http://xn--pytm-5na.com/kyc",
+      "legit: 0.13  https://www.amazon.in/gp/help/customer/display.html?nodeId=201",
+      "legit: 0.76  https://accounts.google.com/signin/v2/identifier?service=mail",
+      "legit: 0.07  https://www.irctc.co.in/nget/train-search",
+      "legit: 0.03  https://www.sbi.co.in/web/personal-banking"
+    ]
+  },
+  "full_url_synthetic_paths": {
+    "A_phiusiil_test_pr_auc": 0.9956,
+    "B1_heldout_tranco_bare_flagged": 0.0004,
+    "B2_heldout_tranco_with_paths_flagged": 0.6962,
+    "C_phish_vs_tranco_with_paths": {
+      "pr_auc": 0.9331,
+      "fpr_at_95_recall": 0.5134
+    },
+    "hand_made": [
+      "scam: 0.49  https://sbi-kyc-update.example-secure.com/login",
+      "scam: 1.00  http://192.168.10.5/hdfc/verify-account",
+      "scam: 1.00  https://paytm-refund-claim.in/offer?id=88231&ref=sms",
+      "scam: 1.00  http://xn--pytm-5na.com/kyc",
+      "legit: 0.99  https://www.amazon.in/gp/help/customer/display.html?nodeId=201",
+      "legit: 0.99  https://accounts.google.com/signin/v2/identifier?service=mail",
+      "legit: 0.96  https://www.irctc.co.in/nget/train-search",
+      "legit: 0.92  https://www.sbi.co.in/web/personal-banking"
+    ]
+  }
+}
