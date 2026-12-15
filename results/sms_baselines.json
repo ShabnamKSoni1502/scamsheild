@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "pr_auc": 0.8427,
+    "fpr_at_95_recall": 0.0708
+  },
+  "naive_bayes": {
+    "pr_auc": 0.9362,
+    "fpr_at_95_recall": 0.1283
+  }
+}

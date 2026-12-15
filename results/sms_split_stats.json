@@ -1,0 +1,10 @@
+{
+  "rows_before_dedup": 5572,
+  "rows_after_dedup": 5157,
+  "duplicates_removed": 415,
+  "rows_with_conflicting_labels": 0,
+  "train": 3609,
+  "val": 774,
+  "test": 774,
+  "spam_share_test": 0.124
+}
