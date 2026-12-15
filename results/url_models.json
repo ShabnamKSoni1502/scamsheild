@@ -1,0 +1,23 @@
+{
+  "rows_before_dedup": 235795,
+  "rows_after_dedup": 235370,
+  "domain_overlap_train_test": 0,
+  "test_rows": 39326,
+  "test_phish_share": 0.329,
+  "rules": {
+    "pr_auc": 0.4502,
+    "fpr_at_95_recall": 1.0
+  },
+  "logreg_all_feats": {
+    "pr_auc": 0.9977,
+    "fpr_at_95_recall": 0.0
+  },
+  "hgb_all_feats": {
+    "pr_auc": 0.9977,
+    "fpr_at_95_recall": 0.0
+  },
+  "hgb_no_https_www": {
+    "pr_auc": 0.9972,
+    "fpr_at_95_recall": 0.0
+  }
+}
