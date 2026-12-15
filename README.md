@@ -22,3 +22,16 @@ Work in progress.
   |---|---|---|
   | Keyword rules | 0.843 | 0.071 |
   | Naive Bayes (word TF-IDF) | 0.936 | 0.128 |
+- Day 2 (SMS): Logistic regression, test set (774 messages):
+  | Features | Val PR-AUC | Test PR-AUC | FPR @ 95% recall |
+  |---|---|---|---|
+  | word 1-2 grams | 0.975 | 0.987 | 0.006 |
+  | char 2-5 grams (selected on validation) | 0.989 | 0.997 | 0.000 |
+  | word + char | 0.988 | 0.997 | 0.000 |
+  Caveat: the UCI test set is easy, so these are expected to drop on my India-style messages.
+## URL data: what I removed and why
+PhiUSIIL has 56 columns. I kept only the raw URL and the label, and computed my own features from the URL
+string. I dropped 29 page-content columns (e.g. LineOfCode, HasPasswordField, NoOfJS) because they require
+downloading the page, which is not possible at click time. I also dropped 4 derived columns
+(URLSimilarityIndex, TLDLegitimateProb, CharContinuationRate, URLCharProb) as they are not simple URL-string features.
+425 duplicate URLs were removed. Train/test split is by domain so the same site never appears in both.
