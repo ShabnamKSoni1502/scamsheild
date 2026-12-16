@@ -52,3 +52,13 @@ Random guessing scores about 0.5 PR-AUC on this set. The model that scored 0.997
 False positives on genuine messages: bank alerts 83%, OTP 67%, delivery 62%.
 Recall on scams by language: English 77%, Hindi 40%, Hinglish 27%.
 Sample is small (100 messages), so per-category numbers are rough.
+
+- The SMS model trained on UCI scored PR-AUC 0.997 on the UCI test set but 0.613 on my India-style set
+  (random guessing is about 0.5 there). It flagged 50% of genuine messages, mostly bank alerts (10 of 12),
+  OTP messages (8 of 12) and deliveries (5 of 8). In the error file, every false alarm scored higher (0.50-0.97)
+  than every missed scam (0.03-0.44), so raising or lowering the threshold cannot fix this.
+- Likely cause (not yet proven): UCI spam is full of prices, numbers and "call now", and UCI genuine
+  messages are casual chats. The model appears to treat amounts and digits as spam, and genuine bank
+  alerts are full of both.
+- 11 of 19 missed scams were Hinglish or Hindi, a language the training data never contained. English scams
+  without links or prize words (fake SIM deactivation, cyber-crime call, "share the OTP to get a refund") were also missed.
