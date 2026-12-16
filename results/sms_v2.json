@@ -1,0 +1,75 @@
+{
+  "india_train_rows": 120,
+  "india_test_rows": 100,
+  "main_weight": 5,
+  "india_weight_0": {
+    "uci_test": {
+      "pr_auc": 0.9965,
+      "fpr_at_95_recall": 0.0,
+      "recall": 0.969,
+      "false_positive_rate": 0.0
+    },
+    "india_test": {
+      "pr_auc": 0.6128,
+      "fpr_at_95_recall": 0.92,
+      "recall": 0.62,
+      "false_positive_rate": 0.5
+    }
+  },
+  "india_weight_1": {
+    "uci_test": {
+      "pr_auc": 0.9946,
+      "fpr_at_95_recall": 0.0,
+      "recall": 0.969,
+      "false_positive_rate": 0.0
+    },
+    "india_test": {
+      "pr_auc": 0.9759,
+      "fpr_at_95_recall": 0.1,
+      "recall": 0.98,
+      "false_positive_rate": 0.18
+    }
+  },
+  "india_weight_5": {
+    "uci_test": {
+      "pr_auc": 0.9945,
+      "fpr_at_95_recall": 0.0,
+      "recall": 0.948,
+      "false_positive_rate": 0.0
+    },
+    "india_test": {
+      "pr_auc": 0.99,
+      "fpr_at_95_recall": 0.08,
+      "recall": 0.98,
+      "false_positive_rate": 0.12
+    }
+  },
+  "india_weight_20": {
+    "uci_test": {
+      "pr_auc": 0.9913,
+      "fpr_at_95_recall": 0.0015,
+      "recall": 0.927,
+      "false_positive_rate": 0.0
+    },
+    "india_test": {
+      "pr_auc": 0.9922,
+      "fpr_at_95_recall": 0.04,
+      "recall": 0.98,
+      "false_positive_rate": 0.08
+    }
+  },
+  "main_by_language_recall": {
+    "en": 0.971,
+    "hi": 1.0,
+    "hinglish": 1.0
+  },
+  "main_by_category_false_positive_rate": {
+    "bank_alert": 0.167,
+    "bill": 0.167,
+    "delivery": 0.0,
+    "other": 0.2,
+    "otp": 0.167,
+    "recharge": 0.0,
+    "refund": 0.0
+  }
+}

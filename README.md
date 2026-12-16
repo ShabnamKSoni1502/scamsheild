@@ -62,3 +62,6 @@ Sample is small (100 messages), so per-category numbers are rough.
   alerts are full of both.
 - 11 of 19 missed scams were Hinglish or Hindi, a language the training data never contained. English scams
   without links or prize words (fake SIM deactivation, cyber-crime call, "share the OTP to get a refund") were also missed.
+- Digit probe (4 message pairs, identical wording with and without digits/amounts): adding digits raised the spam
+  score from 0.10-0.26 to 0.45-0.91. This supports the hypothesis that the UCI-trained model treats numbers and
+  amounts as spam signals, which makes genuine bank alerts look like spam. Only 4 pairs were tested.
