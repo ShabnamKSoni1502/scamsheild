@@ -1,0 +1,26 @@
+{
+  "clean (no attack)": {
+    "recall_no_normalisation": 0.98,
+    "recall_with_normalisation": 0.98
+  },
+  "look-alike letters (Cyrillic)": {
+    "recall_no_normalisation": 0.9,
+    "recall_with_normalisation": 0.98
+  },
+  "spaced keywords (K Y C)": {
+    "recall_no_normalisation": 0.98,
+    "recall_with_normalisation": 0.98
+  },
+  "zero-width characters in keywords": {
+    "recall_no_normalisation": 0.98,
+    "recall_with_normalisation": 0.98
+  },
+  "digit swaps (0 for o, 1 for i, 3 for e)": {
+    "recall_no_normalisation": 0.98,
+    "recall_with_normalisation": 0.98
+  },
+  "genuine_false_positive_rate": {
+    "raw": 0.12,
+    "after_normalisation": 0.12
+  }
+}
