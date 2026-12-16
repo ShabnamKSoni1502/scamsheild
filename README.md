@@ -65,3 +65,15 @@ Sample is small (100 messages), so per-category numbers are rough.
 - Digit probe (4 message pairs, identical wording with and without digits/amounts): adding digits raised the spam
   score from 0.10-0.26 to 0.45-0.91. This supports the hypothesis that the UCI-trained model treats numbers and
   amounts as spam signals, which makes genuine bank alerts look like spam. Only 4 pairs were tested.
+
+### SMS model after adding India-style training data (frozen India test set, 100 messages)
+| Model | UCI test PR-AUC | India test PR-AUC | India recall | India false-positive rate |
+|---|---|---|---|---|
+| UCI only | 0.997 | 0.613 | 0.62 | 0.50 |
+| + India train (weight 5, chosen before testing) | 0.995 | 0.990 | 0.98 | 0.12 |
+
+India recall by language: English 97%, Hindi 100%, Hinglish 100%.
+Weights 1 and 20 are shown in results/sms_v2.json as an ablation. Weight 20 lowers false alarms
+(0.08) but reduces UCI recall (0.927).
+Caveat: both the India training and test sets were written by me (with AI drafting help) in a similar style,
+so these numbers are likely optimistic for real scam messages.  
