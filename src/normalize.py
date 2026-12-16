@@ -10,7 +10,7 @@ HOMOGLYPHS = {
     "\u03bf": "o", "\u03b1": "a", "\u03b5": "e", "\u03c1": "p",
 }
 ZERO_WIDTH = dict.fromkeys(map(ord, "\u200b\u200c\u200d\u2060\ufeff"), None)
-SPACED = re.compile(r"\b(?:[A-Za-z] ){3,}[A-Za-z]\b")
+SPACED = re.compile(r"\b(?:[A-Za-z] ){2,}[A-Za-z]\b")
 LEET = re.compile(r"(?<=[A-Za-z])[0@](?=[A-Za-z])")
 
 
