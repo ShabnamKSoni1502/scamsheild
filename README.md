@@ -41,3 +41,14 @@ downloading the page, which is not possible at click time. I also dropped 4 deri
   The full-URL model still flagged 70% of held-out legit sites with paths; the host-only model flagged 1.3%.
   Host-only PR-AUC on PhiUSIIL is 0.727 (vs 0.996), so about 27 points of the original score came from the path shortcut.
   Remaining weaknesses: FPR at 95% recall is 0.755 on phishing-vs-Tranco; a legitimate Google sign-in URL scored 0.76.
+### India-style test set (100 synthetic messages: 50 scam, 50 genuine; English, Hinglish, Hindi)
+| Model | PR-AUC | Recall @ 0.5 | False-positive rate @ 0.5 |
+|---|---|---|---|
+| Keyword rules | 0.789 | 0.56 | 0.02 |
+| Naive Bayes | 0.706 | 0.14 | 0.02 |
+| Logistic regression (char n-grams) | 0.613 | 0.62 | 0.50 |
+
+Random guessing scores about 0.5 PR-AUC on this set. The model that scored 0.997 on the UCI test set falls to 0.61.
+False positives on genuine messages: bank alerts 83%, OTP 67%, delivery 62%.
+Recall on scams by language: English 77%, Hindi 40%, Hinglish 27%.
+Sample is small (100 messages), so per-category numbers are rough.

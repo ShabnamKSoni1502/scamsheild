@@ -1,5 +1,6 @@
 # project-specific
 data/
 *.csv
+!tests/india_test.csv
 models/*.joblib
 .venv/
