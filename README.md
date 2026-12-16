@@ -35,3 +35,9 @@ string. I dropped 29 page-content columns (e.g. LineOfCode, HasPasswordField, No
 downloading the page, which is not possible at click time. I also dropped 4 derived columns
 (URLSimilarityIndex, TLDLegitimateProb, CharContinuationRate, URLCharProb) as they are not simple URL-string features.
 425 duplicate URLs were removed. Train/test split is by domain so the same site never appears in both.
+- Day 2 (URL): Full-URL model scored PR-AUC 0.996 on PhiUSIIL but flagged 95% of top-5000 Tranco domains.
+  Cause: PhiUSIIL legitimate and phishing URLs differ in path style, which does not reflect real-world links.
+  Added Tranco benign training data (flag rate fell to 11%), then compared host-only vs full-URL with synthetic paths.
+  The full-URL model still flagged 70% of held-out legit sites with paths; the host-only model flagged 1.3%.
+  Host-only PR-AUC on PhiUSIIL is 0.727 (vs 0.996), so about 27 points of the original score came from the path shortcut.
+  Remaining weaknesses: FPR at 95% recall is 0.755 on phishing-vs-Tranco; a legitimate Google sign-in URL scored 0.76.

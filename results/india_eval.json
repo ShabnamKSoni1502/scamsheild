@@ -1,0 +1,36 @@
+{
+  "n_messages": 100,
+  "n_scam": 50,
+  "rules": {
+    "pr_auc": 0.7893,
+    "fpr_at_95_recall": 1.0,
+    "recall_at_2.0": 0.56,
+    "false_positive_rate_at_2.0": 0.02
+  },
+  "naive_bayes": {
+    "pr_auc": 0.7062,
+    "fpr_at_95_recall": 0.86,
+    "recall_at_0.5": 0.14,
+    "false_positive_rate_at_0.5": 0.02
+  },
+  "logreg_char_ngrams": {
+    "pr_auc": 0.6128,
+    "fpr_at_95_recall": 0.92,
+    "recall_at_0.5": 0.62,
+    "false_positive_rate_at_0.5": 0.5
+  },
+  "by_language_recall_on_scams": {
+    "en": 0.765,
+    "hi": 0.4,
+    "hinglish": 0.273
+  },
+  "by_category_false_positive_rate": {
+    "bank_alert": 0.833,
+    "bill": 0.0,
+    "delivery": 0.625,
+    "other": 0.2,
+    "otp": 0.667,
+    "recharge": 0.0,
+    "refund": 1.0
+  }
+}

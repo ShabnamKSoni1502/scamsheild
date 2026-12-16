@@ -1,0 +1,101 @@
+text,label,category,language
+"Dear customer, your SBI KYC expires today. Update now at http://sbi-kyc-verify.example.com or your account will be blocked.",1,kyc,en
+"HDFC Bank: Your account will be suspended in 24 hrs due to incomplete KYC. Click http://hdfc-update.example.net to verify PAN now.",1,kyc,en
+"Aapka KYC expire ho gaya hai. Aaj hi update na kiya to account band ho jayega. Link: http://kyc-bank.example.in/update",1,kyc,hinglish
+"प्रिय ग्राहक, आपका केवाईसी अधूरा है। खाता बंद होने से बचाने के लिए अभी इस लिंक पर क्लिक करें http://kyc-update.example.in",1,kyc,hi
+"Your Paytm KYC is pending. Wallet will be blocked tonight. Complete KYC: http://paytm-kyc.example.com",1,kyc,en
+"Dear user your PAN card is not linked with Aadhaar. Account freeze hoga. Turant verify karein http://pan-link.example.com",1,kyc,hinglish
+"ICICI Alert: Your net banking is locked. Reactivate immediately http://icici-secure.example.org/login and enter card details.",1,kyc,en
+"URGENT: Your Axis Bank account is on hold. Call 98XXXXXXXX now with your debit card number and PIN to unlock.",1,kyc,en
+"Dear consumer, your electricity bill of last month is unpaid. Connection will be disconnected tonight at 9:30 PM. Call 98XXXXXXXX immediately.",1,electricity,en
+"Aapka bijli bill pending hai. Aaj raat 9:30 baje connection kat jayega. Turant is number par call karein 98XXXXXXXX",1,electricity,hinglish
+"बिजली बिल जमा नहीं हुआ है। आज रात कनेक्शन काट दिया जाएगा। तुरंत संपर्क करें 98XXXXXXXX",1,electricity,hi
+"Your power supply will be cut. Update your bill details on the app: http://bijli-pay.example.in/update",1,electricity,en
+"Congratulations! You have won Rs 25,00,000 in the KBC lucky draw. Send Rs 500 processing fee to claim your prize.",1,lottery,en
+"Aapne Rs 10 lakh ka inaam jeeta hai! Claim karne ke liye WhatsApp karein 98XXXXXXXX aur Rs 999 fees bhejein.",1,lottery,hinglish
+"You are the lucky winner of a brand new iPhone! Claim in 10 minutes: http://lucky-winner.example.com",1,lottery,en
+"बधाई हो! आपने 50 लाख रुपये की लॉटरी जीती है। इनाम पाने के लिए 98XXXXXXXX पर संपर्क करें।",1,lottery,hi
+"Lucky Draw: Your mobile number won Rs 5,00,000. Pay Rs 1,500 GST to receive the amount.",1,lottery,en
+"Work from home! Earn Rs 5000 per day by liking videos. No experience needed. Join Telegram now: http://t.me/example",1,job,en
+"Part time job offer: Earn Rs 3000-8000 daily. Message HI on WhatsApp 98XXXXXXXX to start today.",1,job,en
+"Ghar baithe paise kamaye! Roz Rs 4000 tak. Registration fee sirf Rs 300. WhatsApp karein 98XXXXXXXX",1,job,hinglish
+"We are hiring! Review products and earn Rs 500 per task. Pay Rs 1000 deposit to activate your account.",1,job,en
+"घर बैठे कमाएं 10000 रुपये रोज। सिर्फ 500 रुपये रजिस्ट्रेशन फीस। अभी जुड़ें http://earn-home.example.com",1,job,hi
+"Your resume was shortlisted for a Rs 60,000/month job. Pay Rs 2,000 security fee to confirm your joining letter.",1,job,en
+"Income Tax refund of Rs 15,430 is pending. Submit your bank details at http://itr-refund.example.com to receive it.",1,refund,en
+"Your order refund of Rs 2,499 failed. Click http://refund-claim.example.in and enter card number to receive money.",1,refund,en
+"Aapka refund Rs 3,200 approve ho gaya hai. Paane ke liye is link par apni bank details daalein http://refund-now.example.com",1,refund,hinglish
+"GST refund approved. Claim Rs 18,000 now by verifying your account: http://gst-refund.example.in",1,refund,en
+"Electricity board refund Rs 1,150 pending. Share the OTP sent to you to receive the refund.",1,refund,en
+"Hello, I sent you Rs 5,000 by mistake. Please approve the collect request on your UPI app to return it.",1,upi_collect,en
+"Aapke UPI par Rs 2,000 ka cashback aaya hai. Receive karne ke liye collect request accept karein aur PIN daalein.",1,upi_collect,hinglish
+"Sir mera payment galti se aapke account me chala gaya. Please wapas kar do, UPI request bheji hai, approve karein.",1,upi_collect,hinglish
+"To claim your Rs 750 reward, enter your UPI PIN at http://upi-reward.example.com",1,upi_collect,en
+"Scan this QR code to receive Rs 3,000 in your account. Enter your PIN to confirm.",1,upi_collect,en
+"Your parcel is held at customs. Pay Rs 49 delivery fee at http://post-fee.example.com to release.",1,parcel,en
+"Postal service: Your package could not be delivered due to incorrect address. Update details here http://post-redeliver.example.in",1,parcel,en
+"Aapka courier atka hai. Address confirm karne ke liye link kholein http://courier-confirm.example.com aur Rs 25 pay karein.",1,parcel,hinglish
+"Your shipment requires customs clearance. Pay Rs 120 now: http://ship-clear.example.net",1,parcel,en
+"आपका पार्सल रोका गया है। डिलीवरी शुल्क 30 रुपये जमा करें http://parcel-pay.example.in",1,parcel,hi
+"Instant loan up to Rs 5 lakh approved! No documents. Pay Rs 1,500 processing fee to receive the amount today.",1,loan,en
+"Pre-approved personal loan Rs 2,00,000 at 0% interest. Click http://easy-loan.example.com. Offer ends in 1 hour!",1,loan,en
+"Loan turant chahiye? Bina CIBIL check ke Rs 50,000. Install this app http://loan-app.example.in/apk",1,loan,hinglish
+"Your SIM will be deactivated in 2 hours. Press 1 to speak to our executive and complete verification.",1,sim,en
+"Dear customer, your SIM card KYC has expired. Share Aadhaar and OTP on 98XXXXXXXX to avoid disconnection.",1,sim,en
+"Your WhatsApp account will be banned today. Verify now: http://chat-verify.example.com",1,account,en
+"Your streaming payment failed. Update your card within 24 hours: http://billing-update.example.net",1,account,en
+"Insurance bonus Rs 1,25,000 is ready for you. Pay Rs 3,000 tax to release the amount. Call 98XXXXXXXX",1,insurance,en
+"ATM card block ho gaya hai. Unblock karne ke liye card number aur CVV bhejein 98XXXXXXXX par.",1,kyc,hinglish
+"Dear sir, I am calling from the cyber crime department. A case is registered against your Aadhaar. Call 98XXXXXXXX to avoid arrest.",1,impersonation,en
+"Your electricity meter needs urgent KYC update. Download the app http://meter-kyc.example.in/app",1,electricity,en
+"Win cash daily! Play now and withdraw instantly. Deposit just Rs 100 to start: http://win-cash.example.com",1,lottery,en
+"Your OTP for transaction of Rs 1,250 at ExampleStore is 483920. Do not share it with anyone. -ExampleBank",0,otp,en
+"483920 is your one time password for login to ExampleBank NetBanking. Valid for 10 minutes. Never share your OTP.",0,otp,en
+"Use OTP 774201 to verify your mobile number on ExampleApp. It expires in 5 minutes. Do not share with anyone.",0,otp,en
+"Your OTP is 120934 for UPI registration. Do not share this code with anyone including bank staff. -ExampleBank",0,otp,en
+"OTP 560782 for Rs 899.00 payment to ExampleMart on your card ending 4821. Not you? Call 1800-XXX-XXXX immediately.",0,otp,en
+"Aapka OTP 392817 hai. Ise kisi ke saath share na karein. Valid for 10 mins. -ExampleBank",0,otp,hinglish
+"ExampleCab: 6042 is your verification code to log in. Never share this code.",0,otp,en
+"आपका ओटीपी 215098 है। इसे किसी के साथ साझा न करें। -ExampleBank",0,otp,hi
+"Your mobile verification code is 889120. Do not share with anyone. -ExampleGov",0,otp,en
+"Dear customer, OTP for adding a new payee is 301457. If you did not request this, call the number on your card.",0,otp,en
+"Your OTP for ExampleShop order #4512 is 927314. Share it with the delivery agent only at the time of delivery.",0,otp,en
+"Use 118273 as your login code for ExamplePay. Do not share it with anyone.",0,otp,en
+"Rs 2,300.00 debited from A/c XX4821 on 12-Dec-26. Avl bal Rs 15,420.55. Not you? Call 1800-XXX-XXXX. -ExampleBank",0,bank_alert,en
+"Rs 25,000.00 credited to A/c XX4821 on 10-Dec-26 by NEFT from ExampleCorp. Avl bal Rs 40,420.55.",0,bank_alert,en
+"UPI: Rs 450.00 debited from A/c XX4821 to ExampleStore on 14-Dec-26. UPI Ref 4412XXXXXXXX.",0,bank_alert,en
+"Your ExampleBank credit card ending 7731 has a bill of Rs 8,420. Due date 20-Dec-26. Pay via the official app or website.",0,bank_alert,en
+"Your A/c XX4821 balance is Rs 12,105.30 as of 15-Dec-26.",0,bank_alert,en
+"Aapke account XX4821 se Rs 1,000 nikale gaye ATM se. Balance Rs 9,540. Agar aapne nahi kiya to bank se sampark karein.",0,bank_alert,hinglish
+"ExampleBank: Your KYC update is due. Please visit your nearest branch with your original documents. We will never ask for OTP or PIN on call or SMS.",0,bank_alert,en
+"Your FD of Rs 50,000 matures on 28-Dec-26. Visit the branch or the official app to renew.",0,bank_alert,en
+"Dear customer, your debit card ending 9023 has been blocked as per your request. Order a new card on the official app.",0,bank_alert,en
+"Your EMI of Rs 4,350 for loan A/c XX1190 will be debited on 05-Jan-27. Please maintain sufficient balance.",0,bank_alert,en
+"आपके खाते XX4821 में 5,000 रुपये जमा किए गए हैं। उपलब्ध शेष 18,320 रुपये। -ExampleBank",0,bank_alert,hi
+"Statement for your credit card ending 7731 is ready. Total due Rs 3,200. View it in the official app.",0,bank_alert,en
+"Your ExampleShop order #4512 has been shipped and will arrive by 18-Dec. Track at https://www.exampleshop.in/track",0,delivery,en
+"Out for delivery: your parcel from ExampleMart will arrive today between 2 PM and 6 PM. -ExampleCourier",0,delivery,en
+"Your order has been delivered. Thank you for shopping with ExampleShop. Rate your experience in the app.",0,delivery,en
+"Aapka order kal tak deliver ho jayega. Tracking ID EX12345678. -ExampleCourier",0,delivery,hinglish
+"Delivery attempt failed as no one was available. We will try again tomorrow. -ExampleCourier",0,delivery,en
+"Your Speed Post article EX123456789IN was delivered on 14-Dec-26. -Example Post",0,delivery,en
+"Your food order from ExampleKitchen is on the way. Delivery partner Raj will reach in 15 mins.",0,delivery,en
+"Your cab is arriving. Driver: Suresh, vehicle JH01XX1234. Share trip OTP 4821 only with your driver.",0,delivery,en
+"Your recharge of Rs 299 is successful. Validity 28 days. Thank you for choosing ExampleTel.",0,recharge,en
+"Your data pack is 80% used. 1 GB remaining. Recharge via the ExampleTel app.",0,recharge,en
+"Aapka plan 3 din me expire hoga. Recharge karein ExampleTel app se.",0,recharge,hinglish
+"Your Rs 719 plan is active till 10-Feb-27. 2 GB/day data and unlimited calls.",0,recharge,en
+"आपका प्लान कल समाप्त हो रहा है। ExampleTel ऐप से रिचार्ज करें।",0,recharge,hi
+"Dear subscriber, your DTH balance is low. Recharge to keep watching. -ExampleDTH",0,recharge,en
+"Your electricity bill for Nov-26 is Rs 1,840. Due date 25-Dec-26. Pay on the official website or app.",0,bill,en
+"Bill payment of Rs 1,840 received. Thank you. Receipt no. 5521XXXX. -Example Electricity Board",0,bill,en
+"Aapka bijli bill Rs 1,200 hai, last date 30 December. Online pay karein official website par.",0,bill,hinglish
+"Your broadband bill of Rs 699 is due on 22-Dec. Auto-pay is enabled.",0,bill,en
+"Gas booking confirmed. Cylinder will be delivered in 2 days. Booking ID 7781XXXX.",0,bill,en
+"Your insurance premium of Rs 5,600 is due on 01-Jan-27. Pay via the official app or branch.",0,bill,en
+"Hi, this is the clinic reception. Your appointment is confirmed for 17-Dec at 5 PM.",0,other,en
+"Your refund of Rs 2,499 for order #4512 has been processed and will reflect in 5-7 working days.",0,refund,en
+"Your insurance claim has been settled. Rs 12,000 credited to your account on 12-Dec.",0,other,en
+"Interview scheduled for 18-Dec, 11 AM at our office. Please carry your resume and ID. -ExampleHR",0,other,en
+"Reminder: your train PNR 4521XXXXXX departs on 20-Dec at 06:15. Have a safe journey.",0,other,en
+"Happy New Year! Wishing you a joyful 2027. -Team ExampleBank",0,other,en
