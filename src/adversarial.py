@@ -28,7 +28,12 @@ KEY_RE = re.compile(r"\b(" + "|".join(KEY) + r")\b", re.I)
 CYR = {"a": "\u0430", "e": "\u0435", "o": "\u043e", "p": "\u0440", "c": "\u0441",
        "x": "\u0445", "y": "\u0443", "i": "\u0456"}
 
-attacks = {
+attacks = { 
+        "links and phone numbers removed": lambda t: re.sub(
+        r"\s+", " ",
+        re.sub(r"https?://\S+|\b\d{2}X{8}\b|\b\d{5,}\b", "", t)).strip(),
+    "links removed + look-alike letters": lambda t: "".join(
+        CYR.get(c, c) for c in re.sub(r"https?://\S+|\b\d{2}X{8}\b", "", t)),
     "clean (no attack)": lambda t: t,
     "look-alike letters (Cyrillic)": lambda t: "".join(CYR.get(c, c) for c in t),
     "spaced keywords (K Y C)": lambda t: KEY_RE.sub(lambda m: " ".join(m.group(0)), t),

@@ -1,4 +1,12 @@
 {
+  "links and phone numbers removed": {
+    "recall_no_normalisation": 0.8,
+    "recall_with_normalisation": 0.8
+  },
+  "links removed + look-alike letters": {
+    "recall_no_normalisation": 0.52,
+    "recall_with_normalisation": 0.8
+  },
   "clean (no attack)": {
     "recall_no_normalisation": 0.98,
     "recall_with_normalisation": 0.98
