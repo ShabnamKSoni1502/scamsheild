@@ -1,5 +1,5 @@
 ---
-title: Gradio Lite
+title: Scamshield
 emoji: 🖼️
 colorFrom: yellow
 colorTo: red
