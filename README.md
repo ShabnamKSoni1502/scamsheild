@@ -1,3 +1,13 @@
+---
+title: ScamShield
+emoji: 🛡️
+colorFrom: red
+colorTo: yellow
+sdk: gradio
+sdk_version: X.Y.Z
+app_file: app/app.py
+pinned: false
+---
 # ScamShield
 
 SMS, URL and WhatsApp scam triage for India-style messages.
