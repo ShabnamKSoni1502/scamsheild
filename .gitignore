@@ -7,3 +7,5 @@ models/*.joblib
 !models/sms_model_v2.joblib
 !models/url_model_v3_host_only.joblib
 .venv/
+__pycache__/
+*.pyc
