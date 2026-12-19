@@ -434,4 +434,5 @@ with gr.Blocks(**blocks_kwargs) as demo:
     demo.load(fn=None, inputs=None, outputs=None, js=JS_RESTORE_V5)
 
 if __name__ == "__main__":
-    demo.launch(**launch_kwargs)
+    import os
+    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)), **launch_kwargs)
