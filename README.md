@@ -90,5 +90,5 @@ Caveat: both the India training and test sets were written by me (with AI drafti
 so these numbers are likely optimistic for real scam messages.  
 =======
 **Live demo:** https://scamsheild-sd3u.onrender.com/
-**Landing page:** https://shias09-scamshield-demo.hf.space
+**Landing page:** https://shias09-scamshield.hf.space
 The app runs on Render's free tier, so after a quiet period the first load can take about a minute.
