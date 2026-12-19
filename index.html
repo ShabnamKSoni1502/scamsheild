@@ -1,57 +1,87 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Gradio-Lite: Serverless Gradio Running Entirely in Your Browser</title>
-        <meta name="description" content="Gradio-Lite: Serverless Gradio Running Entirely in Your Browser">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScamShield: is this message a scam?</title>
+<noscript><meta http-equiv="refresh" content="4;url=https://scamsheild-sd3u.onrender.com/"></noscript>
+<style>
+  :root { --bg:#F1F3F9; --card:#FFFFFF; --ink:#1C1B4B; --body:#2A2E45; --muted:#5B6180; --marigold:#F4A71D; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0F1222; --card:#181C33; --ink:#F2F3FA; --body:#D9DCEC; --muted:#A3A9C6; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100vh; display:grid; place-items:center; padding:20px;
+         background:var(--bg); color:var(--body); font-family:system-ui, "Segoe UI", sans-serif; }
+  main { width:100%; max-width:560px; background:var(--card); border-radius:22px; overflow:hidden;
+         border:1px solid rgba(128,128,160,.25); }
+  header { background:#1C1B4B; color:#fff; padding:26px 24px; display:flex; gap:16px; align-items:center; }
+  header h1 { margin:0; font-size:1.9rem; line-height:1.1; }
+  header p { margin:4px 0 0; color:#D6D8F0; }
+  .body { padding:22px 24px 26px; }
+  .body p { line-height:1.6; margin:0 0 14px; }
+  #status { color:var(--muted); font-size:.95rem; min-height:3em; }
+  .row { display:flex; flex-wrap:wrap; gap:10px; margin-top:6px; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 22px;
+         border-radius:999px; font:600 1rem system-ui, sans-serif; text-decoration:none; cursor:pointer; border:0; }
+  .go { background:var(--marigold); color:#1C1B4B; }
+  .alt { background:transparent; color:var(--ink); border:2px solid rgba(128,128,160,.5); }
+  .btn:focus-visible { outline:3px solid #C62F2A; outline-offset:2px; }
+  .small { font-size:.85rem; color:var(--muted); margin-top:18px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg width="48" height="54" viewBox="0 0 64 72" aria-hidden="true">
+      <path d="M32 3 6 13v20c0 18 11 30 26 36 15-6 26-18 26-36V13z" fill="#F4A71D"/>
+      <path d="M20 36l8 8 17-18" stroke="#1C1B4B" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div>
+      <h1>ScamShield</h1>
+      <p>Is this message a scam?</p>
+    </div>
+  </header>
+  <div class="body">
+    <p>Paste an SMS, WhatsApp message or link. You get a risk score, the warning signs behind it, and a safe next step.
+       Works with English, Hindi and Hinglish.</p>
+    <p id="status" aria-live="polite"></p>
+    <div class="row">
+      <a class="btn go" id="open" href="https://scamsheild-sd3u.onrender.com/" target="_top" rel="noopener">Open the app now</a>
+      <button class="btn alt" id="stay" type="button">Stay on this page</button>
+      <a class="btn alt" href="https://github.com/ShabnamKSoni1502/scamsheild" target="_top" rel="noopener">Code on GitHub</a>
+    </div>
+    <p class="small">The app runs on a free server that goes to sleep when nobody is using it, so the first load can take about a minute.
+      Research demo, not a security product.</p>
+  </div>
+</main>
+<script>
+  const APP = "https://scamsheild-sd3u.onrender.com/";
+  const status = document.getElementById("status");
+  let left = 6;
+  let timer = null;
 
-        <script type="module" crossorigin src="https://cdn.jsdelivr.net/npm/@gradio/lite/dist/lite.js"></script>
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@gradio/lite/dist/lite.css" />
+  function go() {
+    try { window.top.location.replace(APP); }
+    catch (e) { window.location.replace(APP); }
+  }
 
-        <style>
-            html, body {
-                margin: 0;
-                padding: 0;
-                height: 100%;
-            }
-        </style>
-    </head>
-    <body>
-        <gradio-lite>
-            <gradio-file name="app.py" entrypoint>
-import gradio as gr
+  // wake the free server while the visitor reads this page
+  fetch(APP, { mode: "no-cors" }).catch(function () {});
 
-from filters import as_gray
+  function tick() {
+    if (left <= 0) { go(); return; }
+    status.textContent = "Taking you to the app in " + left + " seconds. The free server may need a moment to wake up.";
+    left -= 1;
+    timer = setTimeout(tick, 1000);
+  }
 
-def process(input_image):
-    output_image = as_gray(input_image)
-    return output_image
+  document.getElementById("stay").addEventListener("click", function () {
+    clearTimeout(timer);
+    status.textContent = "Automatic redirect stopped. Use the button when you are ready.";
+  });
 
-demo = gr.Interface(
-    process,
-    "image",
-    "image",
-    examples=["lion.jpg", "logo.png"],
-)
-
-demo.launch()
-            </gradio-file>
-
-            <gradio-file name="filters.py">
-from skimage.color import rgb2gray
-
-def as_gray(image):
-    return rgb2gray(image)
-            </gradio-file>
-
-            <gradio-file name="lion.jpg" url="https://raw.githubusercontent.com/gradio-app/gradio/main/gradio/test_data/lion.jpg" />
-            <gradio-file name="logo.png" url="https://raw.githubusercontent.com/gradio-app/gradio/main/guides/assets/logo.png" />
-
-            <gradio-requirements>
-# Same syntax as requirements.txt
-scikit-image
-            </gradio-requirements>
-        </gradio-lite>
-    </body>
+  tick();
+</script>
+</body>
 </html>
