@@ -1,11 +1,12 @@
 ---
 title: ScamShield
 emoji: 🛡️
-colorFrom: red
+colorFrom: indigo
 colorTo: yellow
 sdk: gradio
-sdk_version: X.Y.Z
+sdk_version: 6.33.1
 app_file: app/app.py
+python_version: "3.12"
 pinned: false
 ---
 # ScamShield
