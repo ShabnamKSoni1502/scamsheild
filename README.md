@@ -89,3 +89,6 @@ Weights 1 and 20 are shown in results/sms_v2.json as an ablation. Weight 20 lowe
 Caveat: both the India training and test sets were written by me (with AI drafting help) in a similar style,
 so these numbers are likely optimistic for real scam messages.  
 =======
+**Live demo:** https://scamsheild-sd3u.onrender.com/
+**Landing page:** https://shias09-scamshield-demo.hf.space
+The app runs on Render's free tier, so after a quiet period the first load can take about a minute.
