@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: ScamShield
 emoji: 🛡️
 colorFrom: indigo
@@ -88,3 +89,11 @@ Weights 1 and 20 are shown in results/sms_v2.json as an ablation. Weight 20 lowe
 (0.08) but reduces UCI recall (0.927).
 Caveat: both the India training and test sets were written by me (with AI drafting help) in a similar style,
 so these numbers are likely optimistic for real scam messages.  
+=======
+title: Scamshield
+emoji: 🖼️
+colorFrom: yellow
+colorTo: red
+sdk: static
+pinned: false
+---
