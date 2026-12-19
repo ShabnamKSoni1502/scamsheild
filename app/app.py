@@ -1,4 +1,5 @@
-"""ScamShield web app (Gradio), friendly responsive design. Run from the project root:  python app/app.py"""
+"""ScamShield web app (Gradio). Run from the project root:  python app/app.py
+Needs these files next to it in the app folder: charts.py and story.py"""
 import html
 import inspect
 import sys
@@ -13,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from scamshield import analyze  # noqa: E402
 from charts import CHART_CSS, results_html, tables_markdown  # noqa: E402
 from story import BRAND_HTML, JS_RESTORE_V5, STORY_CSS, story_html  # noqa: E402
+
 CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Hind:wght@400;500;600&display=swap');
 
@@ -37,9 +39,6 @@ body, .gradio-container { background: var(--ss-bg) !important; }
 .gradio-container textarea, .gradio-container input { font-size: 16px !important; }
 footer { display: none !important; }
 
-.ss-themebar { justify-content: flex-end !important; margin: 4px 0 0 !important; }
-.ss-theme { max-width: 240px; min-height: 40px; }
-
 /* hero */
 .ss-hero { display:flex; gap:20px; align-items:center; background:#1C1B4B; color:#fff; border-radius:20px; padding:26px 28px; margin:6px 0 14px; }
 .ss-hero svg { flex:none; }
@@ -52,7 +51,7 @@ footer { display: none !important; }
 .ss-h { margin:0 0 8px; font-family:'Baloo 2',sans-serif; font-weight:700; font-size:1.25rem; color:var(--ss-ink); }
 .ss-go { min-height:52px; font-weight:600; font-size:1.05rem !important; background:var(--ss-marigold) !important; color:#1C1B4B !important; border:0 !important; }
 .ss-clear { min-height:52px; }
-.ss-go:focus-visible, .ss-chip:focus-visible, .ss-clear:focus-visible, .ss-theme:focus-visible { outline:3px solid var(--ss-high); outline-offset:2px; }
+.ss-go:focus-visible, .ss-chip:focus-visible, .ss-clear:focus-visible { outline:3px solid var(--ss-high); outline-offset:2px; }
 .ss-chips { flex-wrap:wrap !important; gap:8px !important; }
 .ss-chip { min-height:44px; flex:0 1 auto !important; min-width:0 !important; }
 .ss-hint { margin:6px 0 2px; font-size:.95rem; color:var(--ss-muted); }
@@ -120,9 +119,6 @@ THEME = gr.themes.Base(
 
 JS_TOGGLE = ("() => { const d = document.body.classList.toggle('dark'); "
              "try { localStorage.setItem('ss-theme', d ? 'dark' : 'light'); } catch (e) {} }")
-JS_RESTORE = ("() => { try { const t = localStorage.getItem('ss-theme'); "
-              "if (t === 'dark') document.body.classList.add('dark'); "
-              "else if (t === 'light') document.body.classList.remove('dark'); } catch (e) {} }")
 
 # ---------- Text: English and Hindi ----------
 UI = {
