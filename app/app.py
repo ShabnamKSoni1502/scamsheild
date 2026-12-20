@@ -435,4 +435,6 @@ with gr.Blocks(**blocks_kwargs) as demo:
 
 if __name__ == "__main__":
     import os
-    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)), **launch_kwargs)
+    on_host = "PORT" in os.environ
+    demo.launch(server_name="0.0.0.0" if on_host else "127.0.0.1",
+                server_port=int(os.environ.get("PORT", 7860)), **launch_kwargs)
